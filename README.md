@@ -30,7 +30,7 @@ Además de la tecnología, el I+D, la automatización y el ecosistema Linux, des
 ## Experiencia Profesional
 
 ### **Pilot X** — *Tech Lead & I+D*
-*Octubre 2024 – Actualidad*
+*Febrero 2026 – Actualidad*
 
 - **Liderazgo técnico e I+D:** investigación, diseño de arquitectura de código, prototipado de nuevas soluciones tecnológicas, toma de decisiones técnicas y mentoría del equipo.
 - **I+D en Plataformas & MLOps:** concepción y desarrollo de **Launchpad** y **Launchpad SDK** (herramientas declarativas en Python para compilación de grafos de infraestructura on-prem), runners de modelos ML runtime-agnósticos e integración con **MLflow** (registro, versionado y serving).
